@@ -157,7 +157,7 @@ class Setting:
         self.BOT_CATEGORY = ['udp-flood','ssh','web-login']
 
         # API token
-        self.API_TOKEN = 'zRVqTf2kRYAWlyZhcPgrM9mWWue1DOjW2lPEVPb1n0y74B6pikeIS0M21iusVti2f2yyLyk9weu2Dgjpv0xy63mWpikYSMbAWm0gSL0TAXWsFIDeWVdVrOtdiLp4icOrJjFZjy5NnxUKeGcX1yQimQBg4L3CkK38hU5ZPbI2lcB8PI3ZbPaB6RPJZyE3ki4PAHPWYZKq'
+        self.API_TOKEN = 'DRp4oDZK1ZZcuGiVR5WBMqXWFAQWRj5JsPBJcW5qNzOnBlI3JCNPGbDKqG51U91nJDlFAQNFWRIbexMDsgXSyyU8Cu0YiF8QQ7zG6E9twIcnnHgiAOBwtlsQp57c1BLJdap9lRmkCgGM9Dh8Yy534kj4DVVTUFjH5WAiLLie6ZWyWNBmv4Sdyr5tGrEstBg1tvvUcEoc'
 
         self.MAIN_LOOP_DELAY = 15
 

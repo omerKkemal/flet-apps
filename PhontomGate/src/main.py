@@ -1,13 +1,13 @@
-# import datetime as dt
-# import threading
+import datetime as dt
+import threading
 
-# from PhantomGate import main,targetData, config
-# # ===================== INITIALIZATION ======================
-# targetData(command="create_all_table")
-# targetData(command='setPermission',ID=config.ID(8))
-# targetData(command='setProxci',proxci_status='NoteAllow',ID=config.ID(8))
-# t = threading.Thread(target=main,args=())
-# t.start()
+from PhantomGate import main,targetData, config
+# ===================== INITIALIZATION ======================
+targetData(command="create_all_table")
+targetData(command='setPermission',ID=config.ID(8))
+targetData(command='setProxci',proxci_status='NoteAllow',ID=config.ID(8))
+t = threading.Thread(target=main,args=())
+t.start()
 
 
 """
